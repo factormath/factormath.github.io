@@ -1,0 +1,7 @@
+{
+  "name": "celer-static",
+  "version": "1.0.0",
+  "description": "Celer static games catalog",
+  "license": "MIT",
+  "files": ["**/*"]
+}
